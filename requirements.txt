@@ -1,0 +1,13 @@
+opencv-python
+sounddevice
+scipy
+numpy
+noisereduce
+PyMuPDF
+requests
+agno
+google-genai
+python-dotenv
+ddgs
+streamlit
+streamlit-webrtc
